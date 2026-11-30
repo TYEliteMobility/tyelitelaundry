@@ -95,10 +95,8 @@
     .price-table td:last-child { text-align:right; font-weight:700; white-space:nowrap; color:var(--gold); }
     .two>.panel:nth-child(2) h2, .two>.panel:nth-child(2) .small { text-align:center; }
     .photo-section h2 { text-align:center; }
-    .gallery { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:12px; }
-    .gallery img { display:block; grid-column:span 2; width:100%; height:220px; object-fit:contain; border:1px solid var(--border); border-radius:10px; background:rgba(255,255,255,.88); }
-    .gallery img:nth-child(4) { grid-column:2 / span 2; }
-    .gallery img:nth-child(5) { grid-column:4 / span 2; }
+    .gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+    .gallery img { display:block; width:100%; height:220px; object-fit:contain; border:1px solid var(--border); border-radius:10px; background:rgba(255,255,255,.88); }
     .contact-section { margin-top:28px; }
     .contact-section .panel { text-align:center; }
     .contact-section h2 { margin-bottom:18px; }
@@ -123,7 +121,6 @@
     @media(max-width:760px) {
       .two { grid-template-columns:1fr; }
       .gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
-      .gallery img, .gallery img:nth-child(4), .gallery img:nth-child(5) { grid-column:auto; }
     }
     @media(max-width:700px) { body { background-image:url('Marbre_blanc_mmobile.jpg'); } }
     @media(max-width:520px) {
@@ -215,6 +212,7 @@
         <img src="Laverie2.jpg" alt="Clothes prepared by our laundry service" loading="lazy">
         <img src="Laverie3.jpg" alt="Fresh folded laundry in protective packaging" loading="lazy">
         <img src="Laverie5.jpg" alt="Laundry ready for collection" loading="lazy">
+        <img src="Laverie6.jpg" alt="Real photo of T&amp;Y Elite Laundry Service in Bangkok" loading="lazy">
       </div>
     </section>
 
