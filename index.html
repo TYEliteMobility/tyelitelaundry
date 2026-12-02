@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Laundry Service Bangkok — 100 THB/kg | T&amp;Y Elite Laundry Service</title>
-  <meta name="description" content="T&Y Elite Laundry Service in Ratchathewi, Bangkok. Wash, dry, fold and pack for 100 THB/kg (minimum 2 kg). Hotel and home laundry collection and delivery available.">
+  <meta name="description" content="T&amp;Y Elite Laundry Service in Ratchathewi, Bangkok, near Pratunam and Phaya Thai. Wash, dry, fold and pack for 100 THB/kg (minimum 2 kg).">
   <link rel="canonical" href="https://tyelitelaundry.pages.dev/">
   <link rel="alternate" hreflang="en" href="https://tyelitelaundry.pages.dev/">
   <link rel="alternate" hreflang="th" href="https://tyelitelaundry.pages.dev/th/">
@@ -16,7 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Laundry Service Bangkok | T&amp;Y Elite Laundry Service">
-  <meta property="og:description" content="Wash, dry, fold and pack in Bangkok. 100 THB/kg, minimum 2 kg. Hotel and home collection and delivery available.">
+  <meta property="og:description" content="Wash, dry, fold and pack in Ratchathewi, Bangkok, near Pratunam and Phaya Thai. 100 THB/kg, minimum 2 kg.">
   <meta property="og:image" content="https://tyelitelaundry.pages.dev/IMGwashndry.jpg">
   <meta property="og:image:alt" content="T&Y Elite Laundry Service official logo">
   <meta property="og:image:type" content="image/jpeg">
@@ -30,7 +30,7 @@
     "@type": "DryCleaningOrLaundry",
     "name": "T&Y Elite Laundry Service",
     "url": "https://tyelitelaundry.pages.dev/",
-    "description": "Wash, dry, fold and pack laundry in Ratchathewi, Bangkok. 100 THB/kg, minimum 2 kg. Hotel and home collection and delivery available. No ironing service.",
+    "description": "Wash, dry, fold and pack laundry in Ratchathewi, Bangkok, near Pratunam and Phaya Thai. 100 THB/kg, minimum 2 kg. No ironing service.",
     "telephone": "+66641232436",
     "image": "https://tyelitelaundry.pages.dev/Laverie4.jpg",
     "logo": "https://tyelitelaundry.pages.dev/IMGwashndry.jpg",
@@ -46,9 +46,7 @@
       "@type": "OfferCatalog",
       "name": "Laundry Services",
       "itemListElement": [
-        {"@type":"Offer","name":"Wash, dry, fold and pack — per kilogram","price":"100","priceCurrency":"THB"},
-        {"@type":"Offer","name":"One-way laundry collection or delivery","price":"300","priceCurrency":"THB"},
-        {"@type":"Offer","name":"Laundry collection and return delivery","price":"500","priceCurrency":"THB"}
+        {"@type":"Offer","name":"Wash, dry, fold and pack — per kilogram","price":"100","priceCurrency":"THB"}
       ]
     }
   }
@@ -89,10 +87,6 @@
     .panel h2 { color:var(--gold); font:500 clamp(20px,2.5vw,26px)/1.35 'Marcellus',Georgia,serif; margin:0 0 12px; }
     .panel p { margin:10px 0; }
     .price { font-size:clamp(27px,4vw,39px); font-weight:800; color:var(--ink); margin:12px 0; }
-    .small { color:var(--ink); font-size:12px; }
-    .price-table { width:100%; border-collapse:collapse; }
-    .price-table td { padding:10px; border-bottom:1px solid rgba(155,111,40,.25); }
-    .price-table td:last-child { text-align:right; font-weight:700; white-space:nowrap; color:var(--gold); }
     .two>.panel:nth-child(2) h2, .two>.panel:nth-child(2) .small { text-align:center; }
     .photo-section h2 { text-align:center; }
     .gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
@@ -169,7 +163,13 @@
     margin-top: 6px;
   }
 }
-
+/* Encadré principal des tarifs de blanchisserie */
+.laundry-pricing {
+  width:100%;
+  max-width:800px;
+  margin:0 auto;
+  display:flow-root;
+}
   </style>
 </head>
 <body>
@@ -188,22 +188,14 @@
       <h1 class="section-title">T&amp;Y Elite Laundry Service</h1>
       <p class="lead">Fresh, clean laundry while you enjoy Bangkok. We wash, dry, fold and pack your clothes with care.</p>
     </div>
-    <div class="two">
-      <div class="panel" style="text-align:center">
-        <h2>Wash · Dry · Fold · Pack</h2>
-        <p class="price">100 THB / kg</p>
-        <p>Minimum order: <strong>2 kg</strong> (200 THB)</p>
-        <p style="font-size:17px;"><strong>NO IRONING</strong> service available.</p>
-      </div>
-      <div class="panel">
-        <h2>Hotel &amp; Home Laundry Service</h2>
-        <table class="price-table">
-          <tr><td>One-way collection or delivery</td><td>300 THB</td></tr>
-          <tr><td>Collection and return delivery</td><td>500 THB</td></tr>
-        </table>
-        <p class="small">Transport charges are additional to the laundry price. Subject to confirmation.</p>
-      </div>
-    </div>
+   <div class="laundry-pricing">
+  <div class="panel" style="text-align:center">
+    <h2>Wash · Dry · Fold · Pack</h2>
+    <p class="price">100 THB / kg</p>
+    <p>Minimum order: <strong>2 kg</strong> (200 THB)</p>
+    <p style="font-size:17px;"><strong>NO IRONING</strong> service available.</p>
+  </div>
+</div>
     <section class="panel photo-section" aria-labelledby="photos-title">
       <h2 id="photos-title">Our Laundry — Real Photos</h2>
       <div class="gallery">
@@ -211,7 +203,7 @@
         <img src="Laverie1.jpg" alt="Clean folded and packed clothing" loading="lazy">
         <img src="Laverie2.jpg" alt="Clothes prepared by our laundry service" loading="lazy">
         <img src="Laverie3.jpg" alt="Fresh folded laundry in protective packaging" loading="lazy">
-        <img src="Laverie5.jpg" alt="Laundry ready for collection" loading="lazy">
+        <img src="Laverie5.jpg" alt="Clean folded and packed laundry" loading="lazy">
         <img src="Laverie6.jpg" alt="Real photo of T&amp;Y Elite Laundry Service in Bangkok" loading="lazy">
       </div>
     </section>
