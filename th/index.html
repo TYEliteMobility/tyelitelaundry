@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ร้านซักอบผ้า กรุงเทพฯ — 100 บาท/กก. | T&amp;Y Elite Laundry Service</title>
-  <meta name="description" content="T&Y Elite Laundry Service บริการซัก อบ พับ และแพ็กผ้า ย่านราชเทวี กรุงเทพฯ ราคา 100 บาท/กก. ขั้นต่ำ 2 กก. มีบริการรับและส่งผ้าถึงโรงแรมหรือที่พัก">
+  <meta name="description" content="T&amp;Y Elite Laundry Service บริการซัก อบ พับ และแพ็กผ้า ย่านราชเทวี กรุงเทพฯ ใกล้ประตูน้ำและพญาไท ราคา 100 บาท/กก. ขั้นต่ำ 2 กก.">
   <link rel="canonical" href="https://tyelitelaundry.pages.dev/th/">
   <link rel="alternate" hreflang="en" href="https://tyelitelaundry.pages.dev/">
   <link rel="alternate" hreflang="th" href="https://tyelitelaundry.pages.dev/th/">
@@ -16,7 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+Thai:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <meta property="og:type" content="website">
   <meta property="og:title" content="บริการซักอบผ้า กรุงเทพฯ | T&amp;Y Elite Laundry Service">
-  <meta property="og:description" content="บริการซัก อบ พับ และแพ็กผ้าในกรุงเทพฯ 100 บาท/กก. ขั้นต่ำ 2 กก. มีบริการรับและส่งผ้าถึงโรงแรมและที่พัก">
+  <meta property="og:description" content="บริการซัก อบ พับ และแพ็กผ้า ย่านราชเทวี กรุงเทพฯ ใกล้ประตูน้ำและพญาไท ราคา 100 บาท/กก. ขั้นต่ำ 2 กก.">
   <meta property="og:url" content="https://tyelitelaundry.pages.dev/th/">
   <meta property="og:image" content="https://tyelitelaundry.pages.dev/IMGwashndry.jpg">
   <meta property="og:image:alt" content="T&Y Elite Laundry Service official logo">
@@ -30,7 +30,7 @@
     "@context": "https://schema.org",
     "@type": "DryCleaningOrLaundry",
     "name": "T&Y Elite Laundry Service",
-    "description": "บริการซัก อบ พับ และแพ็กผ้าในเขตราชเทวี กรุงเทพฯ ราคา 100 บาทต่อกิโลกรัม ขั้นต่ำ 2 กิโลกรัม มีบริการรับและส่งผ้าถึงโรงแรมหรือที่พัก ไม่มีบริการรีดผ้า",
+    "description": "บริการซัก อบ พับ และแพ็กผ้าในเขตราชเทวี กรุงเทพฯ ใกล้ประตูน้ำและพญาไท ราคา 100 บาทต่อกิโลกรัม ขั้นต่ำ 2 กิโลกรัม ไม่มีบริการรีดผ้า",
     "url": "https://tyelitelaundry.pages.dev/th/",
     "telephone": "+66641232436",
     "image": "https://tyelitelaundry.pages.dev/Laverie4.jpg",
@@ -47,9 +47,7 @@
       "@type": "OfferCatalog",
       "name": "บริการซักอบผ้า",
       "itemListElement": [
-        {"@type":"Offer","name":"ซัก อบ พับ และแพ็กผ้า ต่อกิโลกรัม","price":"100","priceCurrency":"THB"},
-        {"@type":"Offer","name":"รับผ้าหรือส่งผ้าเที่ยวเดียว","price":"300","priceCurrency":"THB"},
-        {"@type":"Offer","name":"รับผ้าและส่งผ้าคืน","price":"500","priceCurrency":"THB"}
+        {"@type":"Offer","name":"ซัก อบ พับ และแพ็กผ้า ต่อกิโลกรัม","price":"100","priceCurrency":"THB"}
       ]
     }
   }
@@ -90,10 +88,6 @@
     .panel h2 { color:var(--gold); font:500 clamp(20px,2.5vw,26px)/1.35 'Noto Sans Thai','Marcellus',Georgia,serif; margin:0 0 12px; }
     .panel p { margin:10px 0; }
     .price { font-size:clamp(27px,4vw,39px); font-weight:800; color:var(--ink); margin:12px 0; }
-    .small { color:var(--ink); font-size:12px; }
-    .price-table { width:100%; border-collapse:collapse; }
-    .price-table td { padding:10px; border-bottom:1px solid rgba(155,111,40,.25); }
-    .price-table td:last-child { text-align:right; font-weight:700; white-space:nowrap; color:var(--gold); }
     .two>.panel:nth-child(2) h2, .two>.panel:nth-child(2) .small { text-align:center; }
     .photo-section h2 { text-align:center; }
     .gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
@@ -152,6 +146,13 @@
     .partner a { color:#B18A45 !important; }
     /* Partenaire : nom à la ligne uniquement sur mobile */
     @media(max-width:520px) { .partner a { display:block; margin-top:6px; } }
+    /* Encadré principal des tarifs de blanchisserie */
+    .laundry-pricing {
+      width:100%;
+      max-width:800px;
+      margin:0 auto;
+      display:flow-root;
+}
   </style>
 </head>
 <body>
@@ -169,20 +170,12 @@
       <h1 class="section-title">T&amp;Y Elite Laundry Service</h1>
       <p class="lead">เที่ยวกรุงเทพฯ ได้อย่างสบายใจ พร้อมเสื้อผ้าที่สะอาดสดชื่น เราใส่ใจทุกขั้นตอน ทั้งซัก อบ พับ และแพ็กเสื้อผ้าของคุณ</p>
     </div>
-    <div class="two">
+    <div class="laundry-pricing">
       <div class="panel" style="text-align:center">
         <h2>ซัก · อบ · พับ · แพ็ก</h2>
         <p class="price">100 บาท / กก.</p>
         <p>รับขั้นต่ำ <strong>2 กก.</strong> (200 บาท)</p>
         <p style="font-size:17px;"><strong>ไม่มีบริการรีดผ้า</strong></p>
-      </div>
-      <div class="panel">
-        <h2>บริการซักอบผ้าสำหรับโรงแรมและที่พัก</h2>
-        <table class="price-table">
-          <tr><td>รับผ้าหรือส่งผ้าเที่ยวเดียว</td><td>300 บาท</td></tr>
-          <tr><td>รับผ้าและส่งผ้าคืน</td><td>500 บาท</td></tr>
-        </table>
-        <p class="small">ค่ารับส่งผ้าคิดแยกจากค่าซักอบผ้า โดยต้องยืนยันค่าบริการก่อน</p>
       </div>
     </div>
     <section class="panel photo-section" aria-labelledby="photos-title">
@@ -192,7 +185,7 @@
         <img src="/Laverie1.jpg" alt="เสื้อผ้าที่ซัก พับ และแพ็กเรียบร้อย" loading="lazy">
         <img src="/Laverie2.jpg" alt="เสื้อผ้าที่จัดเตรียมโดยร้านซักอบผ้าของเรา" loading="lazy">
         <img src="/Laverie3.jpg" alt="เสื้อผ้าสะอาดพับและบรรจุอย่างเรียบร้อย" loading="lazy">
-        <img src="/Laverie5.jpg" alt="ผ้าที่พร้อมให้ลูกค้ามารับ" loading="lazy">
+        <img src="/Laverie5.jpg" alt="เสื้อผ้าสะอาดที่พับและแพ็กเรียบร้อย" loading="lazy">
         <img src="/Laverie6.jpg" alt="ภาพถ่ายจริงจากร้าน T&amp;Y Elite Laundry Service ในกรุงเทพฯ" loading="lazy">
       </div>
     </section>
